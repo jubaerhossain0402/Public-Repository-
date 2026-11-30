@@ -1,12 +1,17 @@
-# Jubaer Hossain
+<!-- Header -->
+<div align="center">
 
-**Aspiring Web Developer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:374151&height=190&section=header&text=Jubaer%20Hossain&fontSize=42&fontColor=F5F0E8&fontAlignY=38&desc=Aspiring%20Web%20Developer&descAlignY=60&descSize=16" width="100%" alt="Jubaer Hossain — Aspiring Web Developer" />
 
-I am a student focused on learning web development and building practical projects. I enjoy exploring how the web works, improving my skills through hands-on practice, and turning ideas into useful digital experiences.
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=900&color=6B7280&center=true&vCenter=true&width=520&lines=Learning+Web+Development;Building+with+HTML%2C+CSS+%26+JavaScript;Turning+ideas+into+real+projects" alt="Learning web development, building projects" />
+
+</div>
 
 ---
 
-## About
+## About Me
+
+I am a student focused on learning web development and building practical projects. I enjoy understanding how the web works, improving through hands-on practice, and turning ideas into useful digital experiences.
 
 - Currently learning **HTML, CSS, and JavaScript**
 - Interested in frontend development and responsive web design
@@ -15,40 +20,40 @@ I am a student focused on learning web development and building practical projec
 
 ## Technologies & Tools
 
-**Currently learning**
+<div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
+**Currently Learning**
 
-**Tools**
+<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**Tools I Use**
 
-## Selected Project
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and Visual Studio Code" />
+
+</div>
+
+## Featured Project
 
 ### Personal Portfolio
 
-A personal portfolio website created to present my background, skills, and projects.
+A personal portfolio website to present my background, skills, and projects.
 
-[View repository](https://github.com/jubaerhossain0402/test1-portfolio)
+[View Project Repository](https://github.com/jubaerhossain0402/test1-portfolio)
 
-## Learning Goals
+## Current Learning Goals
 
 - Strengthen HTML and semantic markup
 - Build responsive layouts with CSS
 - Develop interactive features with JavaScript
-- Create and publish more complete web projects
+- Create and publish complete web projects
 - Explore modern frontend development practices
 
-## GitHub Activity
+## GitHub Statistics
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=jubaerhossain0402&show_icons=true&hide_title=true&hide_border=true&include_all_commits=true&theme=default" alt="GitHub statistics" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jubaerhossain0402&layout=compact&hide_border=true&theme=default" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jubaerhossain0402&show_icons=true&hide_title=true&hide_border=true&include_all_commits=true&theme=transparent" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jubaerhossain0402&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
 </div>
 
@@ -56,8 +61,18 @@ A personal portfolio website created to present my background, skills, and proje
 
 ## Connect
 
-[GitHub Profile](https://github.com/jubaerhossain0402)
+<div align="center">
 
----
+<a href="https://github.com/jubaerhossain0402">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+</a>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:374151,100:111827&height=100&section=footer" width="100%" alt="" />
 
 <sub>Learning through practice. Building with purpose. Improving with every project.</sub>
+
+</div>
